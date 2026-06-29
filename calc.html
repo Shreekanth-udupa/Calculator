@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculater</title>
+    <link rel="stylesheet" href="calc.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <h1>CALCULATOR</h1>
+    <main>
+      <div class="container">
+        <div class="calc">
+          <div class="input_container">
+            <input type="text" class="input" placeholder="00" readonly />
+            <!-- <input type="text" class="ans" placeholder="Answer" readonly /> -->
+          </div>
+          <div class="options">
+            <div class="numbers">
+              <button value="9" class="box">9</button>
+              <button value="8" class="box">8</button>
+              <button value="7" class="box">7</button>
+              <button value="6" class="box">6</button>
+              <button value="5" class="box">5</button>
+              <button value="4" class="box">4</button>
+
+              <button value="3" class="box">3</button>
+              <button value="2" class="box">2</button>
+              <button value="1" class="box">1</button>
+              <button value="00" class="box">00</button>
+              <button value="0" class="box">0</button>
+              <button value="." class="box">.</button>
+            </div>
+            <div class="option">
+              <button class="clear">CE</button>
+              <button class="del">
+                <i class="fa-solid fa-delete-left"></i>
+              </button>
+              <button value="+" class="opt">+</button>
+              <button value="*" class="opt">*</button>
+              <button value="-" class="opt">-</button>
+              <button value="/" class="opt">/</button>
+              <button class="equal">=</button>
+              <button class="sqr">
+                <i class="fa-solid fa-square-root-variable"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <button class="mode">DARK MODE OFF</button>
+    <script src="calc.js"></script>
+  </body>
+</html>

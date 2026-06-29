@@ -1,0 +1,136 @@
+* {
+  padding: 0;
+  margin: 0;
+  text-align: center;
+}
+.container {
+  display: flex;
+  height: 75vh;
+  justify-content: center;
+}
+.calc {
+  display: flex;
+  flex-wrap: wrap;
+  width: 70vh;
+  gap: 2px;
+  border: none;
+  border-radius: 1rem;
+  box-shadow: 0 0 1rem black;
+  background-color: #b2b2b2;
+  height: 80%;
+  margin-top: 25px;
+}
+.input_container {
+  height: 15%;
+  width: 100%;
+  gap: 2%;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 5px;
+}
+.input {
+  height: 90%;
+  border: 2px solid black;
+  width: 95%;
+  border-radius: 1rem;
+  background-color: #736f72;
+  font-size: 3rem;
+  text-align: right;
+  display: flex;
+  align-items: center;
+  padding-right: 15px;
+}
+.ans {
+  height: 49%;
+  border: 2px solid black;
+  width: 98%;
+  border-radius: 1rem;
+  background-color: #e9e3e6;
+  font-size: 3rem;
+  text-align: left;
+}
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  margin-left: 10px;
+  height: 85%;
+
+  margin-top: 10px;
+}
+.numbers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  width: 60%;
+  padding-bottom: 5px;
+}
+.option {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  width: 40%;
+  padding-bottom: 5px;
+}
+.box {
+  height: 18%;
+  width: 30%;
+  border: 2px solid black;
+  border-radius: 1rem;
+  background-color: #9a8f97;
+  box-shadow: 0 0 1rem black;
+  font-size: 1.5rem;
+}
+.opt {
+  height: 18%;
+  width: 45%;
+  border: 2px solid black;
+  border-radius: 1rem;
+  background-color: #c3baba;
+  box-shadow: 0 0 1rem black;
+  font-size: 1.5rem;
+}
+.mode {
+  padding: 1rem;
+  font-size: 1rem;
+  position: relative;
+  border-radius: 1rem;
+}
+.sqr {
+  height: 18%;
+  width: 45%;
+  border: 2px solid black;
+  border-radius: 1rem;
+  background-color: #c3baba;
+  box-shadow: 0 0 1rem black;
+  font-size: 1.5rem;
+}
+.clear {
+  height: 18%;
+  width: 45%;
+  border: 2px solid black;
+  border-radius: 1rem;
+  background-color: #c3baba;
+  box-shadow: 0 0 1rem black;
+  font-size: 1.5rem;
+}
+.equal {
+  height: 18%;
+  width: 45%;
+  border: 2px solid black;
+  border-radius: 1rem;
+  background-color: #c3baba;
+  box-shadow: 0 0 1rem black;
+  font-size: 1.5rem;
+}
+.del {
+  height: 18%;
+  width: 45%;
+  border: 2px solid black;
+  border-radius: 1rem;
+  background-color: #c3baba;
+  box-shadow: 0 0 1rem black;
+  font-size: 1.5rem;
+}
